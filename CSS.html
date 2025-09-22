@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS selectors</title>
+</head>
+<body>
+    <style>
+        #hello{
+            color:aqua;
+        }
+        h3{
+            color: blueviolet;
+        }
+        .abc{
+            color: gold;
+        }
+        .abc,#hello,h2{
+            color: blue;
+        }
+        p{
+            color: chartreuse;
+        }
+        h3{
+            color: deeppink !important;
+        }
+        *{
+            color: darkmagenta;
+            background-image: url("https://w0.peakpx.com/wallpaper/147/139/HD-wallpaper-vijay-malavika-mohan-master-thalapathy-thalapathy-vijay-vijay-sethupathi-vijay-thalapathy.jpg");
+        }
+    </style>
+    <h1 style="color: red">CSS</h1>
+    <h2>Selectors</h2>
+    <p>selectors are used to style internal and external </p>
+    <h3>Types of Selectors:</h3>
+    <h3>1.Simple</h3>
+    <h3>2.Combinator</h3>
+    <h3>3.Attributor</h3>
+    <h3>4.Pseudo classes</h3>
+    <h3>5.Pseudo elements</h3>
+    <h2>Simple selectors types:</h2>
+    <h3>a.element(p)</h3>
+    <p>Targets all HTML elements of a specific type (tag name).</p>
+    <h3 class="abc xy">b.class(.)</h3>
+    <p>Targets elements that have a specific class attribute.</p>
+    <h3 id="hello">c.id(#)</h3>
+    <p>Targets a single unique element with a specific id attribute.</p>
+    <h3 class="Hey">d.grouping(,)</h3>
+    <p>Groups multiple selectors to apply the same style to all of them.</p>
+    <h3 class="abc">e.universal(*)</h3>
+    <p>Targets all elements on the page.</p>
+</body>
+</html>
+    
